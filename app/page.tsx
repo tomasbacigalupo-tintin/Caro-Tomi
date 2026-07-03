@@ -87,7 +87,7 @@ export default function Home() {
         </div>
 
         <div className="space-y-3">
-          <p className="font-serif text-3xl">17:00</p>
+          <p className="font-serif text-3xl">17:30</p>
           <h2 className="smallcaps text-sm leading-relaxed">
             Estancia
             <br />
@@ -118,10 +118,7 @@ export default function Home() {
       {/* ——— Vestimenta ——— */}
       <section className="space-y-2">
         <h2 className="smallcaps text-sm text-ink-soft">Código de vestimenta</h2>
-        <p className="font-serif text-2xl">Formal / Elegante</p>
-        <p className="font-body italic text-ink-soft">
-          Lo único que pedimos es evitar el blanco — se lo dejamos a la novia.
-        </p>
+        <p className="font-serif text-2xl">Adecuada para la ceremonia</p>
       </section>
 
       <div className="my-16 sm:my-20">
