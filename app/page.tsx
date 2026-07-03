@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Countdown } from "@/components/Countdown";
 import { CopiarAlias } from "@/components/CopiarAlias";
 import { Casita } from "@/components/Casita";
+import { Monograma } from "@/components/Monograma";
 import fotoParque from "@/public/fotos/foto-parque.jpg";
 import fotoBanco from "@/public/fotos/foto-banco.jpg";
 import fotoRetrato from "@/public/fotos/foto-retrato.jpg";
@@ -26,6 +27,8 @@ export default function Home() {
     <main className="mx-auto max-w-2xl px-6 py-16 text-center sm:py-24">
       {/* ——— Portada ——— */}
       <section className="space-y-10">
+        <Monograma />
+
         <p className="mx-auto max-w-md font-body italic leading-relaxed text-ink-soft">
           &ldquo;No me ruegues que te deje, y me aparte de tí; porque dondequiera que tú fueres,
           iré yo, y dondequiera que vivieres, viviré.&rdquo;
@@ -112,6 +115,19 @@ export default function Home() {
         <Divisor />
       </div>
 
+      {/* ——— Vestimenta ——— */}
+      <section className="space-y-2">
+        <h2 className="smallcaps text-sm text-ink-soft">Código de vestimenta</h2>
+        <p className="font-serif text-2xl">Formal / Elegante</p>
+        <p className="font-body italic text-ink-soft">
+          Lo único que pedimos es evitar el blanco — se lo dejamos a la novia.
+        </p>
+      </section>
+
+      <div className="my-16 sm:my-20">
+        <Divisor />
+      </div>
+
       {/* ——— Fotos ——— */}
       <section className="space-y-8">
         <h2 className="smallcaps text-sm text-ink-soft">Nosotros</h2>
@@ -153,10 +169,10 @@ export default function Home() {
         </div>
 
         <div className="mx-auto max-w-md space-y-2">
-          <p className="font-serif text-2xl">Ayudanos a armar nuestra casita</p>
+          <p className="font-serif text-2xl">Ayudanos a armar nuestra casa</p>
           <p className="font-body italic leading-relaxed text-ink-soft">
             El mejor regalo es que nos acompañes ese día. Pero si además querés sumar un
-            ladrillito para nuestro nuevo hogar, podés hacerlo acá:
+            ladrillo para nuestro nuevo hogar, podés hacerlo acá:
           </p>
         </div>
 
